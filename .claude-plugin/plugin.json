@@ -1,0 +1,18 @@
+{
+  "name": "dev-workflow",
+  "description": "techidsk 的固化开发工作流命令集：ADR 决策记录、踩坑沉淀、规格驱动开发、Conventional Commits 提交、PR/发版/hotfix/worktree 流程。同时支持 Claude Code 与 Codex。",
+  "version": "0.1.0",
+  "author": {
+    "name": "techidsk"
+  },
+  "homepage": "https://github.com/techidsk/dev-workflow",
+  "keywords": [
+    "workflow",
+    "commands",
+    "adr",
+    "commit",
+    "release",
+    "spec",
+    "codex"
+  ]
+}

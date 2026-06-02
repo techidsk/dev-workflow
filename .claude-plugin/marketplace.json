@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "dev-workflow",
+  "description": "techidsk 的个人开发工作流命令集（Claude Code + Codex）",
+  "owner": {
+    "name": "techidsk"
+  },
+  "plugins": [
+    {
+      "name": "dev-workflow",
+      "description": "ADR / 踩坑 / 规格 / 提交 / PR / 发版 / hotfix / worktree 全套固化工作流命令",
+      "author": {
+        "name": "techidsk"
+      },
+      "category": "workflow",
+      "source": "./",
+      "homepage": "https://github.com/techidsk/dev-workflow"
+    }
+  ]
+}
